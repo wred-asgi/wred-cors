@@ -1,12 +1,12 @@
 # wred-cors
 
 Explicit CORS policy for Wred, using Starlette's ASGI CORS implementation.
-Requires Python 3.11+ and Wred 0.14–0.15. Wred's core remains unchanged.
+Requires Python 3.11+ and Wred 0.14–0.16. Wred's core remains unchanged.
 
-Install from GitHub:
+Install from PyPI
 
 ```sh
-python -m pip install git+https://github.com/wred-asgi/wred-cors.git
+python -m pip install wred-cors
 ```
 
 From a source checkout, use `python -m pip install .`.
